@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURUM — Maison de Luxe</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Aurum</a>
+  <ul class="nav-links">
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">Parfums</a></li>
+    <li><a href="#">Joaillerie</a></li>
+    <li><a href="#">Maroquinerie</a></li>
+    <li><a href="#">Horlogerie</a></li>
+  </ul>
+  <a href="#" class="nav-cta">Prendre Rendez-vous</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="hero-line-left"></div>
+  <div class="hero-line-right"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span>Collection Printemps 2025</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="hero-title-line">L'Art</span>
+      <span class="hero-title-line">du Raffinement</span>
+      <span class="hero-title-line">Éternel</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Chaque pièce est une symphonie de savoir-faire ancestral et d'élégance contemporaine, façonnée pour ceux qui comprennent que le luxe véritable est une philosophie de vie.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#" class="btn-primary">Découvrir la Collection &#8594;</a>
+      <a href="#" class="btn-ghost">
+        Notre Héritage
+        <span class="btn-arrow">&#8599;</span>
+      </a>
+    </div>
+  </div>
+  <div class="hero-actions">
+    <button onclick="enregistrementNom()">
+      Sauvegarder
+    </button>
+    <button onclick="lireNom()">
+      Lire
+    </button>
+    <button onclick="supprimerNom()">
+      Supprimer
+    </button>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Défiler</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee">
+    <span class="marquee-item">Haute Couture <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Parfumerie Exclusive <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Joaillerie d'Exception <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Maroquinerie Artisanale <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Horlogerie Suisse <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Art de Vivre <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Savoir-Faire Français <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Haute Couture <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Parfumerie Exclusive <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Joaillerie d'Exception <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Maroquinerie Artisanale <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Horlogerie Suisse <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Art de Vivre <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Savoir-Faire Français <span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- COLLECTIONS -->
+<section class="collections">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-label">Nos Collections</div>
+      <h2 class="section-title">Pièces <em>d'Exception</em></h2>
+    </div>
+    <a href="#" class="section-link">Voir tout &#8594;</a>
+  </div>
+
+  <div class="cards-grid">
+
+    <!-- Card 1 — Featured large -->
+    <div class="card reveal">
+      <div class="card-inner">
+        <div class="card-bg card-bg-1"></div>
+        <div class="card-pattern card-pattern-1"></div>
+        <div class="card-art">
+          <div class="fa-perfume-large">
+            <div class="fa-cap"></div>
+            <div class="fa-neck"></div>
+            <div class="fa-body">
+              <div class="fa-label">Aurum</div>
+              <div class="fa-line"></div>
+              <div class="fa-year">No. 12 · 2025</div>
+            </div>
+          </div>
+        </div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-cat">Parfum Signature</div>
+          <h3 class="card-name">Nuit Dorée<br>Extrait</h3>
+          <div class="card-price">À partir de 380 €</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card reveal">
+      <div class="card-inner">
+        <div class="card-bg card-bg-2"></div>
+        <div class="card-art">
+          <div class="watch-art">
+            <div class="watch-strap-top"></div>
+            <div class="watch-case">
+              <div class="watch-face">
+                <div class="watch-hand-hour"></div>
+                <div class="watch-hand-min"></div>
+              </div>
+            </div>
+            <div class="watch-strap-bottom"></div>
+          </div>
+        </div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-cat">Horlogerie</div>
+          <h3 class="card-name">Perpétuel<br>Céleste</h3>
+          <div class="card-price">12 500 €</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card reveal">
+      <div class="card-inner">
+        <div class="card-bg card-bg-3"></div>
+        <div class="card-art">
+          <div class="ring-art">
+            <div class="ring-band"></div>
+            <div class="ring-gem"></div>
+          </div>
+        </div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-cat">Joaillerie</div>
+          <h3 class="card-name">Saphir<br>Impérial</h3>
+          <div class="card-price">8 900 €</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card reveal">
+      <div class="card-inner">
+        <div class="card-bg card-bg-4"></div>
+        <div class="card-art">
+          <div class="bag-art">
+            <div class="bag-handle"></div>
+            <div class="bag-flap"></div>
+            <div class="bag-clasp"></div>
+            <div class="bag-body"></div>
+          </div>
+        </div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-cat">Maroquinerie</div>
+          <h3 class="card-name">Sac<br>Lumière</h3>
+          <div class="card-price">4 200 €</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card reveal">
+      <div class="card-inner">
+        <div class="card-bg card-bg-5"></div>
+        <div class="card-art">
+          <div class="perfume-bottle">
+            <div class="bottle-cap"></div>
+            <div class="bottle-neck"></div>
+            <div class="bottle-body"></div>
+          </div>
+        </div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <div class="card-cat">Parfum</div>
+          <h3 class="card-name">Rose<br>Absolue</h3>
+          <div class="card-price">220 €</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SIGNATURE STRIP -->
+<div class="signature-strip">
+  <div class="strip-item reveal">
+    <div class="strip-icon">✦</div>
+    <div>
+      <div class="strip-label">Notre Philosophie</div>
+      <div class="strip-text">L'Excellence<br>Comme Héritage</div>
+      <p class="strip-desc">Depuis 1892, nous perpétuons l'art du luxe artisanal transmis de génération en génération, sans jamais compromettre la qualité.</p>
+    </div>
+  </div>
+  <div class="strip-item reveal">
+    <div class="strip-icon">◈</div>
+    <div>
+      <div class="strip-label">Savoir-Faire</div>
+      <div class="strip-text">Artisanat<br>d'Exception</div>
+      <p class="strip-desc">Chaque création naît des mains de nos maîtres artisans dans nos ateliers parisiens, alliant techniques ancestrales et innovation moderne.</p>
+    </div>
+  </div>
+  <div class="strip-item reveal">
+    <div class="strip-icon">⬡</div>
+    <div>
+      <div class="strip-label">Service Exclusif</div>
+      <div class="strip-text">Personnalisation<br>Sur Mesure</div>
+      <p class="strip-desc">Un service de conciergerie dédié vous accompagne dans la création de pièces uniques, parfaitement adaptées à vos désirs les plus précieux.</p>
+    </div>
+  </div>
+  <div class="strip-item reveal">
+    <div class="strip-icon">✧</div>
+    <div>
+      <div class="strip-label">Présence Mondiale</div>
+      <div class="strip-text">38 Boutiques<br>dans le Monde</div>
+      <p class="strip-desc">De Paris à Tokyo, nos maisons accueillent une clientèle d'exception dans des espaces architecturaux pensés comme des œuvres d'art.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED STORY -->
+<section class="featured">
+  <div class="featured-visual reveal">
+    <div class="featured-number">01</div>
+    <div class="featured-frame"></div>
+    <div class="featured-main-img">
+      <div class="featured-art-piece">
+        <div class="fa-perfume-large" style="width:140px;height:280px;">
+          <div class="fa-cap" style="width:70px;height:20px;bottom:265px;"></div>
+          <div class="fa-neck" style="width:50px;height:40px;bottom:225px;"></div>
+          <div class="fa-body" style="width:140px;height:225px;">
+            <div class="fa-label" style="font-size:0.9rem;">AURUM</div>
+            <div class="fa-line" style="width:60px;"></div>
+            <div class="fa-label" style="font-size:0.65rem;opacity:0.5;">PARIS</div>
+            <div class="fa-year">Nuit Dorée · No. XII</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="featured-badge">
+      <div class="badge-text">Nouveau · 2025 · Exclusif · Limité ·</div>
+    </div>
+  </div>
+
+  <div class="featured-text reveal">
+    <div class="section-label">Histoire de la Maison</div>
+    <h2 class="section-title">L'Essence<br>de <em>Paris</em></h2>
+    <p class="featured-body">
+      Nuit Dorée, notre création la plus intime, est née d'une alchimie entre la rose de Grasse cueillie à l'aube et l'ambre gris des profondeurs de l'océan. Une symphonie olfactive qui capture l'instant précieux où le jour cède sa place au mystère de la nuit.
+      <br><br>
+      Disponible en édition limitée de 500 flacons numérotés, chaque pièce est accompagnée d'un coffret en bois précieux gravé à la main.
+    </p>
+
+    <div class="featured-stats">
+      <div>
+        <div class="stat-num">500</div>
+        <div class="stat-label">Flacons numérotés</div>
+      </div>
+      <div>
+        <div class="stat-num">42</div>
+        <div class="stat-label">Ingrédients rares</div>
+      </div>
+      <div>
+        <div class="stat-num">6</div>
+        <div class="stat-label">Années de création</div>
+      </div>
+    </div>
+
+    <a href="#" class="btn-primary">Acquérir cette pièce &#8594;</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand">Aurum</div>
+    <p class="footer-tagline">Maison de luxe fondée à Paris en 1892. L'excellence et le savoir-faire artisanal comme philosophie depuis plus d'un siècle.</p>
+  </div>
+
+  <div>
+    <div class="footer-col-title">Collections</div>
+    <ul class="footer-links">
+      <li><a href="#">Parfumerie</a></li>
+      <li><a href="#">Joaillerie</a></li>
+      <li><a href="#">Horlogerie</a></li>
+      <li><a href="#">Maroquinerie</a></li>
+      <li><a href="#">Éditions Limitées</a></li>
+    </ul>
+  </div>
+
+  <div>
+    <div class="footer-col-title">La Maison</div>
+    <ul class="footer-links">
+      <li><a href="#">Notre Histoire</a></li>
+      <li><a href="#">Nos Ateliers</a></li>
+      <li><a href="#">Nos Artisans</a></li>
+      <li><a href="#">Sur Mesure</a></li>
+      <li><a href="#">Boutiques</a></li>
+    </ul>
+  </div>
+
+  <div>
+    <div class="footer-col-title">Services</div>
+    <ul class="footer-links">
+      <li><a href="#">Conciergerie</a></li>
+      <li><a href="#">Gravure & Personnalisation</a></li>
+      <li><a href="#">Entretien & Restauration</a></li>
+      <li><a href="#">Cadeaux Corporatifs</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Aurum Paris. Tous droits réservés. · Mentions légales · Confidentialité</span>
+    <div class="footer-socials">
+      <a href="#" class="social-link">in</a>
+      <a href="#" class="social-link">ig</a>
+      <a href="#" class="social-link">fb</a>
+      <a href="#" class="social-link">yt</a>
+    </div>
+  </div>
+</footer>
+<script>
+  function enregistrementNom(){
+    localStorage.setItem("nom","Socrate");
+  }
+  function lireNom(){
+    alert(localStorage.getItem("nom"));
+  }
+  function supprimerNom(){
+    localStorage.removeItem("nom");
+    alert("nom supprimé avec succès")
+  }
+</script>
+<script>
+  let request = indexedDB.open("MaBase",1);
+  request.onupgradeneeded = event => {
+    let db = event.target.result;
+    db.createObjectStore("etudiants",{keyPath: "id"});
+  };
+
+  request.onsuccess = event => {
+    let db = event.target.result;
+    let transaction = db.transaction("etudiants","readwrite");
+    let store = transaction.objectStore("etudiants");
+    store.add({id:1,nom:"Francis"});
+    store.get(1).onsuccess = e => {
+      console.log(e.target.result);
+  };
+    
+  };
+ 
+</script>
+<script  >
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("/serviceWorker.js").then(()=>console.log("Service Worker registered successfully"))
+  }
+</script>
+<!-- <script src="site.js" ></script> -->
+</body>
+</html>
